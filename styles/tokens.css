@@ -1,0 +1,43 @@
+@layer tokens {
+  :root {
+    color: #f4f4f4;
+    background-color: #05030a;
+    --bg: #05030a;
+    --bg-panel: rgba(255, 255, 255, 0.04);
+    --line: rgba(255, 255, 255, 0.25);
+    --accent: #8ffff3;
+    --accent-2: #7a78ff;
+    --text-muted: rgba(244, 244, 244, 0.7);
+    --motion-fast: 3s;
+    --motion-medium: 8s;
+    --motion-slow: 18s;
+    --glow-intensity: 0.45;
+    --hero-liquid: hsla(190, 85%, 75%, 0.35);
+    --hero-liquid-secondary: hsla(320, 85%, 70%, 0.2);
+  }
+
+  @property --hue-a {
+    syntax: "<number>";
+    inherits: false;
+    initial-value: 190;
+  }
+
+  @property --hue-b {
+    syntax: "<number>";
+    inherits: false;
+    initial-value: 310;
+  }
+
+  @property --hue-c {
+    syntax: "<number>";
+    inherits: false;
+    initial-value: 40;
+  }
+
+  @property --hue-d {
+    syntax: "<number>";
+    inherits: false;
+    initial-value: 120;
+  }
+}
+
